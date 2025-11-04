@@ -57,7 +57,8 @@ pip3 install -r requirements.txt
 
 **Set your OpenAI API key:**
 ```bash
-export OPENAI_API_KEY="your-api-key-here"  # On Windows: set OPENAI_API_KEY=your-api-key-here
+export OPENAI_API_KEY="use openai key for gai926@gmail"  
+# On Windows: set OPENAI_API_KEY=your-api-key-here
 ```
 
 **Run the backend (from project root):**
@@ -83,6 +84,19 @@ Access backend at: http://localhost:8000
 cd frontend
 npm install
 npm start
+```
+
+**If you get npm permission errors:**
+```bash
+# Option 1: Use the fix script
+cd frontend
+./fix_npm.sh
+
+# Option 2: Manual fix
+npm cache clean --force
+sudo chown -R $(whoami) ~/.npm
+rm -rf node_modules package-lock.json
+npm install
 ```
 
 Access React app at: http://localhost:3000
